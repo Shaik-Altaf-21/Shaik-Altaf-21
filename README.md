@@ -1,4 +1,5 @@
-👋 Hi, I'm Shaik Altaf
+# 👋 Hi, I'm Shaik Altaf
+
 I am a process Analyst with expertise in SQL,Excel, and Power BI, dedicated to transforming complex datasets into accurate, actionable insights that drive strategic business growth. My work focuses on data cleaning, KPI reporting, dashboard creation, and process optimization, delivering measurable efficiency gains and improved decision-making.
 
 **🔹** **About Me**
