@@ -1,16 +1,42 @@
-## Hi there 👋
+👋 Hi, I'm Shaik Altaf
+I am a process Analyst with expertise in SQL,Excel, and Power BI, dedicated to transforming complex datasets into accurate, actionable insights that drive strategic business growth. My work focuses on data cleaning, KPI reporting, dashboard creation, and process optimization, delivering measurable efficiency gains and improved decision-making.
 
-<!--
-**Shaik-Altaf-21/Shaik-Altaf-21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**🔹** **About Me**
 
-Here are some ideas to get you started:
+**Current Role:** Process Associate - Process Analyst at Genpact
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Key Achievements:**
+
+Reduced manual reporting effort by 45%.
+
+Improved data accuracy to 99%.
+
+Increased operational productivity by 18%.
+
+Past Roles: Business Operations Analyst at AB Auto Consultancy, improving customer satisfaction and optimizing reporting time.
+
+📈 **Skills & Tools:**
+
+Databases: MySQL, PostgreSQL
+
+Languages: SQL, Python (Pandas, NumPy, Matplotlib)
+
+BI Tools: Power BI, Tableau
+
+Data Skills: Data Cleaning, EDA, KPI Tracking, Statistical Analysis
+
+Soft Skills: Critical Thinking, Communication, Time Management
+
+🚀 **Featured Projects:**
+
+Business Performance Reporting Framework – Created KPI tracking and RCA workflows for global MNC operations.
+
+Interactive Power BI Dashboard – Designed RLS-enabled business dashboards integrating multiple data sources.
+
+Airline Booking Analytics – Used advanced SQL techniques to uncover trends and optimize seat utilization.
+
+🎯 **Goal:**
+
+To deliver high-impact data solutions that improve efficiency, enhance accuracy, and enable informed decision-making across industries.
+
+📫 Connect with me: [LinkedIn](linkedin.com/in/shaik-altaf-a00730249) | ✉️ akramsk2106@gmail.com
